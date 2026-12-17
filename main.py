@@ -3,9 +3,9 @@
 import os
 
 RECIPE = (
-    "Mix 100g medium-roast coffee (coarse, breadcrumbs) +800g cold filtered "
-    "water (1:8) in jar. Stir 10s, cover, fridge 16h. Paper-strain; 0.5g "
-    "salt cuts bitterness. Dilute 1:1 water."
+    "Stir 100g medium-roast coffee (coarse, breadcrumbs) into 800g cold "
+    "filtered water (1:8) in a jar. Cover, fridge 16h. Paper-strain; 0.5g "
+    "salt tames bitterness. Dilute 1:1 to serve."
 )
 
 
